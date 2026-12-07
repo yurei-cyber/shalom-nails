@@ -111,6 +111,11 @@
   const header = document.querySelector(".site-header");
   const storageKey = "shalom-nails-lang";
 
+  function mapSrcFor(lang) {
+    const hl = lang === "ja" ? "ja" : "pt";
+    return `https://maps.google.com/maps?q=34.739,137.726&z=16&hl=${hl}&output=embed`;
+  }
+
   function applyLanguage(lang) {
     const dict = translations[lang] || translations.pt;
     html.lang = lang === "ja" ? "ja" : "pt";
@@ -128,6 +133,14 @@
         el.setAttribute("aria-label", dict[key]);
       }
     });
+
+    const map = document.getElementById("studio-map");
+    if (map) {
+      const next = mapSrcFor(lang);
+      if (map.getAttribute("src") !== next) {
+        map.setAttribute("src", next);
+      }
+    }
 
     langButtons.forEach((btn) => {
       const active = btn.dataset.lang === lang;
