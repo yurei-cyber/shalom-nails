@@ -1,21 +1,28 @@
 /* ==========================================================================
    Shalom Nails spa — visual system
-   Palette: charcoal / near-black, satin gold, high-contrast light text
+   Palette: charcoal / near-black, satin salon green, satin gold accents
+   Green (salon): deep olive-forest, elegant — not neon
+   Gold: monogram, prices, brand luxury details
    Fonts: Cormorant Garamond (display) + Outfit (UI)
    ========================================================================== */
 
 :root {
-  --bg: #0c0b0a;
-  --bg-elevated: #141210;
-  --bg-soft: #1a1714;
-  --ink: #f5f0e8;
-  --ink-muted: #b8b0a4;
-  --ink-faint: #7a736a;
+  --bg: #0a0c0b;
+  --bg-elevated: #121512;
+  --bg-soft: #171b18;
+  --ink: #f3f5f1;
+  --ink-muted: #b0b8b2;
+  --ink-faint: #748078;
   --gold: #c9a65a;
   --gold-soft: #e4d0a0;
   --gold-deep: #8a6d2e;
-  --line: rgba(201, 166, 90, 0.22);
-  --line-strong: rgba(201, 166, 90, 0.45);
+  --green: #4f7a5c;
+  --green-soft: #9bb8a3;
+  --green-deep: #2c4a36;
+  --green-mist: rgba(79, 122, 92, 0.2);
+  --line: rgba(79, 122, 92, 0.28);
+  --line-strong: rgba(79, 122, 92, 0.5);
+  --line-gold: rgba(201, 166, 90, 0.35);
   --radius: 2px;
   --header-h: 4.25rem;
   --font-display: "Cormorant Garamond", "Times New Roman", serif;
@@ -61,7 +68,7 @@ img {
 }
 
 a {
-  color: var(--gold-soft);
+  color: var(--green-soft);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
 }
@@ -111,8 +118,8 @@ address {
   top: -4rem;
   z-index: 100;
   padding: 0.65rem 1rem;
-  background: var(--gold);
-  color: var(--bg);
+  background: var(--green);
+  color: var(--ink);
   font-weight: 500;
   text-decoration: none;
 }
@@ -169,12 +176,13 @@ address {
   place-items: center;
   width: 2rem;
   height: 2rem;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-gold);
   border-radius: 50%;
   font-family: var(--font-display);
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   color: var(--gold);
+  box-shadow: inset 0 0 0 1px rgba(79, 122, 92, 0.25);
 }
 
 .logo-text {
@@ -201,7 +209,7 @@ address {
 
 .nav a:hover,
 .nav a:focus-visible {
-  color: var(--gold-soft);
+  color: var(--green-soft);
 }
 
 .header-actions {
@@ -242,8 +250,8 @@ address {
 }
 
 .lang-btn.is-active {
-  background: rgba(201, 166, 90, 0.16);
-  color: var(--gold-soft);
+  background: var(--green-mist);
+  color: var(--green-soft);
 }
 
 .lang-btn:hover {
@@ -350,25 +358,27 @@ address {
   transform: translateY(-1px);
 }
 
+/* Primary CTAs use salon green; gold remains on brand/monogram/prices */
 .btn-gold {
-  background: linear-gradient(135deg, #e8d5a4 0%, var(--gold) 48%, var(--gold-deep) 100%);
-  color: #1a1408;
+  background: linear-gradient(135deg, #7fa88a 0%, var(--green) 48%, var(--green-deep) 100%);
+  color: #f4f7f4;
   border-color: transparent;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.18);
 }
 
 .btn-gold:hover {
-  color: #0c0b0a;
-  filter: brightness(1.05);
+  color: #fff;
+  filter: brightness(1.06);
 }
 
 .btn-outline {
   background: transparent;
-  color: var(--gold-soft);
+  color: var(--green-soft);
   border-color: var(--line-strong);
 }
 
 .btn-outline:hover {
-  background: rgba(201, 166, 90, 0.08);
+  background: var(--green-mist);
   color: var(--ink);
 }
 
@@ -408,10 +418,11 @@ address {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-color: #12100e;
+  background-color: #101410;
   background-image:
-    linear-gradient(180deg, rgba(12, 11, 10, 0.55) 0%, rgba(12, 11, 10, 0.78) 42%, rgba(8, 7, 7, 0.94) 100%),
-    radial-gradient(ellipse 70% 50% at 50% 20%, rgba(201, 166, 90, 0.18), transparent 60%),
+    linear-gradient(180deg, rgba(10, 12, 11, 0.55) 0%, rgba(10, 12, 11, 0.78) 42%, rgba(6, 8, 7, 0.94) 100%),
+    radial-gradient(ellipse 70% 50% at 50% 18%, rgba(79, 122, 92, 0.22), transparent 58%),
+    radial-gradient(ellipse 45% 35% at 78% 72%, rgba(201, 166, 90, 0.1), transparent 55%),
     url("assets/hero-studio.jpg");
   background-size: cover;
   background-position: center;
@@ -422,8 +433,8 @@ address {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(201, 166, 90, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201, 166, 90, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(79, 122, 92, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79, 122, 92, 0.035) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black, transparent 75%);
   pointer-events: none;
@@ -454,7 +465,7 @@ address {
 }
 
 .hero-eyebrow {
-  color: var(--gold);
+  color: var(--green-soft);
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.22em;
@@ -515,7 +526,7 @@ address {
   width: 1px;
   height: 1.75rem;
   margin: 0.55rem auto 0;
-  background: linear-gradient(var(--gold), transparent);
+  background: linear-gradient(var(--green-soft), transparent);
 }
 
 /* Entrance motions */
@@ -598,7 +609,7 @@ address {
 }
 
 .section-kicker {
-  color: var(--gold);
+  color: var(--green-soft);
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.2em;
@@ -621,7 +632,7 @@ address {
 
 .specialties {
   background:
-    linear-gradient(180deg, transparent, rgba(201, 166, 90, 0.03) 40%, transparent),
+    linear-gradient(180deg, transparent, rgba(79, 122, 92, 0.05) 40%, transparent),
     var(--bg);
   border-top: 1px solid rgba(255, 255, 255, 0.04);
 }
@@ -649,6 +660,7 @@ address {
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--bg-soft);
+  box-shadow: 0 0 0 1px rgba(201, 166, 90, 0.08);
 }
 
 .specialty-visual img {
@@ -665,7 +677,7 @@ address {
 
 .specialty-index {
   display: block;
-  color: var(--gold-deep);
+  color: var(--green);
   font-family: var(--font-display);
   font-size: 1.1rem;
   letter-spacing: 0.12em;
@@ -701,7 +713,7 @@ address {
 .rating-stars span {
   width: 0.85rem;
   height: 0.85rem;
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold-deep));
+  background: linear-gradient(135deg, var(--gold-soft), var(--green));
   clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
 }
 
@@ -727,7 +739,7 @@ address {
   overflow-x: auto;
   border: 1px solid var(--line);
   background:
-    linear-gradient(135deg, rgba(201, 166, 90, 0.04), transparent 40%),
+    linear-gradient(135deg, rgba(79, 122, 92, 0.07), transparent 42%),
     var(--bg-soft);
 }
 
@@ -758,7 +770,7 @@ address {
 }
 
 .price-table tbody tr:hover td {
-  background: rgba(201, 166, 90, 0.04);
+  background: rgba(79, 122, 92, 0.06);
 }
 
 .price-table td {
@@ -787,7 +799,8 @@ address {
 
 .visit {
   background:
-    radial-gradient(ellipse 50% 40% at 100% 0%, rgba(201, 166, 90, 0.08), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, rgba(79, 122, 92, 0.12), transparent 55%),
+    radial-gradient(ellipse 40% 30% at 0% 80%, rgba(201, 166, 90, 0.06), transparent 50%),
     var(--bg);
 }
 
@@ -830,8 +843,9 @@ address {
 
 .booking {
   padding: 2rem 1.5rem;
-  border: 1px solid var(--line);
-  background: linear-gradient(160deg, rgba(201, 166, 90, 0.07), transparent 55%), var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  background: linear-gradient(160deg, rgba(79, 122, 92, 0.14), transparent 55%), var(--bg-elevated);
+  box-shadow: inset 0 0 0 1px rgba(201, 166, 90, 0.08);
 }
 
 .booking .section-lead {
@@ -852,19 +866,19 @@ address {
 
 .ig-handle a {
   text-decoration: none;
-  color: var(--gold-soft);
+  color: var(--green-soft);
 }
 
 .ig-handle a:hover {
-  color: var(--ink);
+  color: var(--gold-soft);
 }
 
 /* Footer */
 
 .site-footer {
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(79, 122, 92, 0.18);
   padding: 2.5rem 1.25rem 3rem;
-  background: #080707;
+  background: #070908;
 }
 
 .footer-inner {
@@ -890,7 +904,7 @@ address {
 }
 
 .footer-ig:hover {
-  color: var(--gold-soft);
+  color: var(--green-soft);
 }
 
 .footer-rights {
