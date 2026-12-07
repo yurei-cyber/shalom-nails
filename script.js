@@ -6,6 +6,7 @@
       skip: "Ir ao conteúdo",
       menu: "Menu",
       "nav.especialidades": "Especialidades",
+      "nav.portfolio": "Portfólio",
       "nav.precos": "Tabela de Preços",
       "nav.localizacao": "Localização",
       "nav.agendamento": "Agendamento",
@@ -22,11 +23,18 @@
       "esp.lead": "Técnica precisa, acabamento limpo e designs pensados para o dia a dia.",
       "esp.item1.title": "Técnicas russas",
       "esp.item1.desc": "Manicure russa com atenção aos detalhes cuticulares e acabamento impecável.",
+      "esp.item1.alt": "Acabamento de unhas — técnicas Shalom Nails spa",
       "esp.item2.title": "Alongamento natural",
       "esp.item2.desc": "Extensões que respeitam a forma da unha, com leveza e resistência.",
+      "esp.item2.alt": "Alongamento de unhas — Shalom Nails spa",
       "esp.item3.title": "Designs delicados",
       "esp.item3.desc": "Arte sutil, brilhos e detalhes elegantes sem exagero.",
+      "esp.item3.alt": "Design detalhado de unhas — Shalom Nails spa",
       "esp.rating": "Avaliação Google",
+      "portfolio.kicker": "Trabalhos reais",
+      "portfolio.title": "Portfólio",
+      "portfolio.lead": "Seleção recente do Instagram @shalom.nsp — toque para ver o post.",
+      "portfolio.more": "Ver mais no Instagram",
       "precos.kicker": "Investimento",
       "precos.title": "Tabela de Preços",
       "precos.lead": "Valores em iene. O preço pode variar conforme o design escolhido.",
@@ -56,6 +64,7 @@
       skip: "本文へスキップ",
       menu: "メニュー",
       "nav.especialidades": "スペシャリティ",
+      "nav.portfolio": "ポートフォリオ",
       "nav.precos": "料金表",
       "nav.localizacao": "アクセス",
       "nav.agendamento": "ご予約",
@@ -72,11 +81,18 @@
       "esp.lead": "精密な技術とクリーンな仕上がり。日常に寄り添うデザイン。",
       "esp.item1.title": "ロシア式テクニック",
       "esp.item1.desc": "キューティクルまで丁寧に整えるロシア式マニキュアと美しい仕上げ。",
+      "esp.item1.alt": "シャロームネイルズの仕上がり",
       "esp.item2.title": "ナチュラルエクステンション",
       "esp.item2.desc": "爪の形を活かした、軽やかで丈夫な長さ出し。",
+      "esp.item2.alt": "長さ出しのネイル",
       "esp.item3.title": "繊細なデザイン",
       "esp.item3.desc": "控えめなアート、輝き、上品なディテール。",
+      "esp.item3.alt": "デザインネイル",
       "esp.rating": "Google評価",
+      "portfolio.kicker": "実例",
+      "portfolio.title": "ポートフォリオ",
+      "portfolio.lead": "Instagram @shalom.nsp の最近の投稿 — タップで投稿を開きます。",
+      "portfolio.more": "Instagramでもっと見る",
       "precos.kicker": "料金",
       "precos.title": "料金表",
       "precos.lead": "表示は円建ての目安です。デザインにより料金が変動する場合があります。",
@@ -131,6 +147,13 @@
       const key = el.getAttribute("data-i18n-aria");
       if (key && dict[key] != null) {
         el.setAttribute("aria-label", dict[key]);
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-alt");
+      if (key && dict[key] != null) {
+        el.setAttribute("alt", dict[key]);
       }
     });
 
