@@ -360,10 +360,10 @@ address {
 
 /* Primary CTAs use salon green; gold remains on brand/monogram/prices */
 .btn-gold {
-  background: linear-gradient(135deg, #7fa88a 0%, var(--green) 48%, var(--green-deep) 100%);
+  background: linear-gradient(135deg, #6a9477 0%, var(--green) 52%, var(--green-deep) 100%);
   color: #f4f7f4;
   border-color: transparent;
-  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.18);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.22);
 }
 
 .btn-gold:hover {
