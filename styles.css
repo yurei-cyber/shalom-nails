@@ -391,9 +391,7 @@ address {
 
 /* --------------------------------------------------------------------------
    Hero — full-bleed composition
-   PHOTO PLACEHOLDER: set .hero-atmosphere background-image to a studio /
-   nail atmosphere photo, e.g. url("assets/hero-studio.jpg"). Keep dark overlay
-   so brand typography stays readable. Suggested size ≥ 1920×1080.
+   REPLACE assets/hero-studio.jpg with a real studio photo when available.
    -------------------------------------------------------------------------- */
 
 .hero {
@@ -410,16 +408,13 @@ address {
   position: absolute;
   inset: 0;
   z-index: -1;
-  /* Replace with real photo:
-     background-image: url("assets/hero-studio.jpg");
-     background-size: cover;
-     background-position: center;
-  */
-  background:
-    radial-gradient(ellipse 80% 55% at 50% 18%, rgba(201, 166, 90, 0.16), transparent 58%),
-    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(138, 109, 46, 0.12), transparent 50%),
-    radial-gradient(ellipse 50% 35% at 15% 70%, rgba(255, 255, 255, 0.03), transparent 45%),
-    linear-gradient(180deg, #12100e 0%, var(--bg) 55%, #080707 100%);
+  background-color: #12100e;
+  background-image:
+    linear-gradient(180deg, rgba(12, 11, 10, 0.55) 0%, rgba(12, 11, 10, 0.78) 42%, rgba(8, 7, 7, 0.94) 100%),
+    radial-gradient(ellipse 70% 50% at 50% 20%, rgba(201, 166, 90, 0.18), transparent 60%),
+    url("assets/hero-studio.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 .hero-atmosphere::after {
@@ -427,8 +422,8 @@ address {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(201, 166, 90, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201, 166, 90, 0.035) 1px, transparent 1px);
+    linear-gradient(rgba(201, 166, 90, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 166, 90, 0.03) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black, transparent 75%);
   pointer-events: none;
@@ -622,9 +617,7 @@ address {
   max-width: 34rem;
 }
 
-/* Especialidades
-   PHOTO PLACEHOLDERS: create assets/specialty-01.jpg … 03.jpg and attach
-   as ::before backgrounds on .specialty-item if you want visual anchors. */
+/* Especialidades — REPLACE specialty-*.jpg with real work photos. */
 
 .specialties {
   background:
@@ -635,7 +628,7 @@ address {
 
 .specialty-list {
   display: grid;
-  gap: 1.75rem;
+  gap: 2rem;
 }
 
 @media (min-width: 800px) {
@@ -646,8 +639,28 @@ address {
 }
 
 .specialty-item {
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.specialty-visual {
+  margin-bottom: 1.15rem;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+}
+
+.specialty-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s var(--ease);
+}
+
+.specialty-item:hover .specialty-visual img {
+  transform: scale(1.03);
 }
 
 .specialty-index {
@@ -656,7 +669,7 @@ address {
   font-family: var(--font-display);
   font-size: 1.1rem;
   letter-spacing: 0.12em;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.55rem;
 }
 
 .specialty-item h3 {
@@ -770,9 +783,7 @@ address {
   font-size: 0.88rem;
 }
 
-/* Visit / booking
-   PHOTO / MAP PLACEHOLDER: .map-placeholder can hold a façade photo
-   (assets/studio-facade.jpg) or an iframe embed of Google Maps. */
+/* Visit / booking */
 
 .visit {
   background:
@@ -800,25 +811,21 @@ address {
   line-height: 1.7;
 }
 
-.map-placeholder {
+.map-frame {
   margin-top: 1.75rem;
-  min-height: 12rem;
-  border: 1px dashed var(--line);
-  background:
-    linear-gradient(135deg, rgba(201, 166, 90, 0.05), transparent),
-    repeating-linear-gradient(
-      -45deg,
-      transparent,
-      transparent 8px,
-      rgba(201, 166, 90, 0.03) 8px,
-      rgba(201, 166, 90, 0.03) 9px
-    );
-  /* Replace with:
-     background-image: url("assets/studio-facade.jpg");
-     background-size: cover;
-     background-position: center;
-     border-style: solid;
-  */
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  overflow: hidden;
+  aspect-ratio: 16 / 11;
+  min-height: 14rem;
+}
+
+.map-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: grayscale(0.35) contrast(1.05) brightness(0.88);
 }
 
 .booking {
@@ -828,11 +835,7 @@ address {
 }
 
 .booking .section-lead {
-  margin-bottom: 1.35rem;
-}
-
-.booking .cta-note {
-  margin-bottom: 0.35rem;
+  margin-bottom: 1.5rem;
 }
 
 @media (min-width: 860px) {
@@ -842,7 +845,7 @@ address {
 }
 
 .ig-handle {
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
   font-family: var(--font-display);
   font-size: 1.35rem;
 }
