@@ -4,7 +4,8 @@ Imagens atuais são **temporárias**. Troque pelos arquivos reais do estúdio ma
 
 | Arquivo | Uso |
 |---|---|
-| `hero-studio.jpg` | Fundo full-bleed do hero (≥1920×1080) |
+| `hero-studio.jpg` | Fundo full-bleed do hero (atual: post IG `DdsOyvpvdf3`) |
+| `ig-DdsOyvpvdf3.jpg` | Cópia da foto do Instagram usada no hero |
 | `specialty-russian.jpg` | Especialidade 01 |
 | `specialty-extension.jpg` | Especialidade 02 |
 | `specialty-design.jpg` | Especialidade 03 |

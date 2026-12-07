@@ -49,7 +49,7 @@
       "loc.maps": "Abrir no Google Maps",
       "book.kicker": "Reserve seu horário",
       "book.title": "Agendamento",
-      "book.lead": "Envie uma mensagem no Instagram Direct para escolher horário e serviço.",
+      "book.lead": "Envie uma mensagem no Instagram Direct ou no WhatsApp para escolher horário e serviço.",
       "footer.rights": "© Shalom Nails spa. Todos os direitos reservados.",
     },
     ja: {
@@ -99,7 +99,7 @@
       "loc.maps": "Googleマップで開く",
       "book.kicker": "ご予約",
       "book.title": "アポイントメント",
-      "book.lead": "ご希望の日時とメニューを、InstagramのDMでお送りください。",
+      "book.lead": "ご希望の日時とメニューを、InstagramのDMまたはWhatsAppでお送りください。",
       "footer.rights": "© Shalom Nails spa. All rights reserved.",
     },
   };
