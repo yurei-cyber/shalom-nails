@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Shalom Nails spa — nail designer Mayara Araki em Hamamatsu, Shizuoka. Técnicas russas, alongamento natural e designs delicados." />
+  <title>Shalom Nails spa · Mayara Araki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Ir ao conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="header-inner">
+      <a class="logo" href="#topo" aria-label="Shalom Nails spa">
+        <span class="logo-mark" aria-hidden="true">SH</span>
+        <span class="logo-text">Shalom</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#especialidades" data-i18n="nav.especialidades">Especialidades</a>
+        <a href="#precos" data-i18n="nav.precos">Tabela de Preços</a>
+        <a href="#localizacao" data-i18n="nav.localizacao">Localização</a>
+        <a href="#agendamento" data-i18n="nav.agendamento">Agendamento</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Idioma / 言語">
+          <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+        <a class="btn btn-sm btn-gold header-cta" href="https://www.instagram.com/shalom.nsp" target="_blank" rel="noopener noreferrer" data-i18n="cta.book">Agendar no Instagram</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="sr-only" data-i18n="menu">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Hero: full-bleed brand composition. Replace hero atmosphere photo later via .hero::before background-image (see styles.css comments). -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="monogram reveal" aria-hidden="true">
+          <svg class="monogram-svg" viewBox="0 0 200 200" role="img">
+            <defs>
+              <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f0e0b8" />
+                <stop offset="45%" stop-color="#c9a65a" />
+                <stop offset="100%" stop-color="#8a6d2e" />
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="92" fill="none" stroke="url(#goldGrad)" stroke-width="1.25" opacity="0.75" />
+            <circle cx="100" cy="100" r="84" fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.35" />
+            <text x="100" y="118" text-anchor="middle" class="monogram-letters">SH</text>
+          </svg>
+        </div>
+        <p class="hero-eyebrow reveal delay-1" data-i18n="hero.eyebrow">Nail designer · Hamamatsu</p>
+        <h1 id="hero-title" class="hero-title reveal delay-1">
+          <span class="brand-name">Shalom Nails spa</span>
+        </h1>
+        <p class="hero-sub reveal delay-2">
+          <span data-i18n="hero.designer">Mayara Araki</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span data-i18n="hero.place">Hamamatsu, Shizuoka (Takaokanishi)</span>
+        </p>
+        <p class="hero-lead reveal delay-2" data-i18n="hero.lead">Cuidado sofisticado para unhas naturais e designs delicados.</p>
+        <div class="hero-cta reveal delay-3">
+          <a class="btn btn-gold" href="https://www.instagram.com/shalom.nsp" target="_blank" rel="noopener noreferrer" data-i18n="cta.bookPrimary">Agendar via Instagram Direct</a>
+          <p class="cta-note" data-i18n="cta.note">Reservas pelo Direct do Instagram</p>
+        </div>
+      </div>
+      <a class="scroll-hint reveal delay-3" href="#especialidades" aria-label="Especialidades">
+        <span data-i18n="hero.scroll">Explorar</span>
+      </a>
+    </section>
+
+    <!-- Especialidades. Photo placeholders: add images under assets/ and wire in .specialty-visual blocks. -->
+    <section class="section specialties" id="especialidades" aria-labelledby="esp-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="esp.kicker">O que oferecemos</p>
+          <h2 id="esp-title" data-i18n="esp.title">Especialidades</h2>
+          <p class="section-lead" data-i18n="esp.lead">Técnica precisa, acabamento limpo e designs pensados para o dia a dia.</p>
+        </header>
+
+        <ul class="specialty-list">
+          <li class="specialty-item">
+            <span class="specialty-index">01</span>
+            <h3 data-i18n="esp.item1.title">Técnicas russas</h3>
+            <p data-i18n="esp.item1.desc">Manicure russa com atenção aos detalhes cuticulares e acabamento impecável.</p>
+          </li>
+          <li class="specialty-item">
+            <span class="specialty-index">02</span>
+            <h3 data-i18n="esp.item2.title">Alongamento natural</h3>
+            <p data-i18n="esp.item2.desc">Extensões que respeitam a forma da unha, com leveza e resistência.</p>
+          </li>
+          <li class="specialty-item">
+            <span class="specialty-index">03</span>
+            <h3 data-i18n="esp.item3.title">Designs delicados</h3>
+            <p data-i18n="esp.item3.desc">Arte sutil, brilhos e detalhes elegantes sem exagero.</p>
+          </li>
+        </ul>
+
+        <aside class="rating" aria-label="Avaliação Google">
+          <div class="rating-stars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <p class="rating-score">5.0</p>
+          <p class="rating-label" data-i18n="esp.rating">Avaliação Google</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Tabela de preços -->
+    <section class="section prices" id="precos" aria-labelledby="precos-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="precos.kicker">Investimento</p>
+          <h2 id="precos-title" data-i18n="precos.title">Tabela de Preços</h2>
+          <p class="section-lead" data-i18n="precos.lead">Valores em iene. O preço pode variar conforme o design escolhido.</p>
+        </header>
+
+        <div class="price-table-wrap" role="region" aria-labelledby="precos-title" tabindex="0">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="precos.col.service">Serviço</th>
+                <th scope="col" data-i18n="precos.col.price">Preço</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="precos.banho">Banho em gel</td>
+                <td class="price">¥5,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.blindagem">Blindagem</td>
+                <td class="price">¥5,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.esmalte">Esmaltação em gel</td>
+                <td class="price">¥6,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.design">Com design</td>
+                <td class="price">+¥1,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.along">Alongamento</td>
+                <td class="price">¥10,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.alongDesign">Alongamento com design</td>
+                <td class="price">¥11,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.pedi">Pedicure</td>
+                <td class="price">¥5,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.remover">Remover gel</td>
+                <td class="price">¥2,000</td>
+              </tr>
+              <tr>
+                <td data-i18n="precos.removerOutro">Remover de outro salão</td>
+                <td class="price">¥3,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-note" data-i18n="precos.note">* O valor final pode variar de acordo com o design.</p>
+      </div>
+    </section>
+
+    <!-- Agendamento + Localização -->
+    <section class="section visit" id="agendamento" aria-labelledby="agenda-title">
+      <div class="section-inner visit-grid">
+        <div class="visit-block" id="localizacao">
+          <p class="section-kicker" data-i18n="loc.kicker">Visite-nos</p>
+          <h2 id="agenda-title" data-i18n="loc.title">Localização</h2>
+          <address class="address">
+            <span data-i18n="loc.address">〒433-8118 Shizuoka, Hamamatsu, Chuo Ward, Takaokanishi, 1 Chome-14-5 内田ビル 101</span>
+          </address>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=34.739,137.726" target="_blank" rel="noopener noreferrer" data-i18n="loc.maps">Abrir no Google Maps</a>
+          <!-- Optional: embed map or studio façade photo later in .map-placeholder -->
+          <div class="map-placeholder" aria-hidden="true"></div>
+        </div>
+
+        <div class="visit-block booking">
+          <p class="section-kicker" data-i18n="book.kicker">Reserve seu horário</p>
+          <h2 data-i18n="book.title">Agendamento</h2>
+          <p class="section-lead" data-i18n="book.lead">O agendamento é feito pelo Instagram Direct @shalom.nsp.</p>
+          <a class="btn btn-gold btn-lg" href="https://www.instagram.com/shalom.nsp" target="_blank" rel="noopener noreferrer" data-i18n="cta.bookPrimary">Agendar via Instagram Direct</a>
+          <p class="cta-note" data-i18n="cta.note">Reservas pelo Direct do Instagram</p>
+          <p class="ig-handle">
+            <a href="https://www.instagram.com/shalom.nsp" target="_blank" rel="noopener noreferrer">@shalom.nsp</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true">SH</span>
+        <span>Shalom Nails spa</span>
+      </div>
+      <a class="footer-ig" href="https://www.instagram.com/shalom.nsp" target="_blank" rel="noopener noreferrer">Instagram · @shalom.nsp</a>
+      <p class="footer-rights" data-i18n="footer.rights">© Shalom Nails spa. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
